@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "@star/ui/tokens.tailwind.css";
+@import "@star/ui/tokens.css";
+@import "@star/ui/style.css";
+
+[data-star-shape-fallback].border-star-outline {
+  --star-shape-border-color: var(--color-star-outline);
+}
+
+[data-star-shape-fallback].shadow-star-floating {
+  --star-shape-background: var(--color-star-surface);
+  --star-shape-shadow: drop-shadow(0 var(--star-elevation-floating) calc(var(--star-elevation-floating) * 2) rgb(0 0 0 / 0.08));
+}
+
+[data-star-shape-fallback].shadow-star-raised {
+  --star-shape-background: var(--color-star-surface);
+  --star-shape-shadow: drop-shadow(0 var(--star-elevation-raised) calc(var(--star-elevation-raised) * 2) rgb(0 0 0 / 0.10));
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-star-background);
+    color: var(--color-star-on-surface);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-star-focus-ring);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-star-selected-container);
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-7xl px-6;
+  }
+
+  .btn {
+    @apply inline-flex min-h-star-button-min-height items-center justify-center gap-2 rounded-star-button border border-transparent px-star-xl py-star-md text-star-label font-medium no-underline transition;
+  }
+
+  .btn-primary {
+    @apply bg-star-primary text-star-on-primary hover:opacity-90;
+  }
+
+  .btn-quiet {
+    @apply bg-star-primary-container text-star-primary hover:bg-star-selected-container;
+  }
+
+  .eyebrow {
+    @apply text-star-label font-medium tracking-[0.08em] text-star-primary uppercase;
+  }
+
+  .section-title {
+    @apply text-star-section-title text-star-on-surface;
+  }
+
+  .prose-copy {
+    @apply text-star-body text-star-on-surface-variant;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-star-pill bg-star-surface-container px-star-md py-star-xs text-star-caption text-star-on-surface-variant;
+  }
+
+  .link-arrow {
+    @apply inline-flex items-center gap-1 text-star-label text-star-primary no-underline hover:underline;
+  }
+}

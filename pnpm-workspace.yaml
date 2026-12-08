@@ -1,0 +1,3 @@
+# esbuild 通过平台包分发二进制，postinstall 不需要执行；显式声明可避免 pnpm 的 ignored-builds 报错。
+allowBuilds:
+  esbuild: false
