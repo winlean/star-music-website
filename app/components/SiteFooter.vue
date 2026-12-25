@@ -1,13 +1,9 @@
-<script setup lang="ts">
-import fontLicenseUrl from '@star/ui/font-license.txt?url&no-inline'
-</script>
-
 <template>
   <footer class="border-t border-star-outline/70 py-star-huge">
     <div class="shell flex flex-col gap-star-lg text-star-caption text-star-on-surface-variant sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-star-xs">
-        <p>© 2026 Star Music · 以 Apache-2.0 协议开源</p>
-        <p>本网站使用 HarmonyOS Sans 字体 · © Huawei Device Co., Ltd. · <a :href="fontLicenseUrl" target="_blank" rel="noreferrer" class="underline hover:text-star-on-surface">字体许可</a></p>
+        <p>© 2026 Star Music · 以 MIT 协议开源</p>
+        <p>字体：<a href="/fonts/LICENSE.txt" target="_blank" rel="noreferrer" class="underline hover:text-star-on-surface">文泉驿微米黑</a> · Apache-2.0</p>
       </div>
       <div class="flex items-center gap-star-lg">
         <a

@@ -3,6 +3,14 @@
 @import "@star/ui/tokens.css";
 @import "@star/ui/style.css";
 
+@font-face {
+  font-family: 'WenQuanYi Micro Hei';
+  src: url('/fonts/wqy-microhei.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+
 [data-star-shape-fallback].border-star-outline {
   --star-shape-border-color: var(--color-star-outline);
 }
@@ -26,7 +34,7 @@
   body {
     background-color: var(--color-star-background);
     color: var(--color-star-on-surface);
-    font-family: var(--font-sans);
+    font-family: 'WenQuanYi Micro Hei', sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 
